@@ -1,19 +1,35 @@
-title: Sovereign Fronts Docs
-description: Documentation for the Sovereign Fronts game and Cinnamon server
+title: "Sovereign Fronts Docs"
+subtitle: "Game & Server Documentation"
+description: "Documentation for the Sovereign Fronts game and Cinnamon server."
 url: "https://docs.sovereign-fronts.com"
 baseurl: ""
+locale: "en-US"
+timezone: "Europe/Madrid"
+
 
 remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+minimal_mistakes_skin: "dark"
+
 
 plugins:
   - jekyll-include-cache
   - jekyll-remote-theme
 
-minimal_mistakes_skin: "dirt"
 
 collections:
   docs:
     output: true
+    permalink: /:collection/:path/
+
+
+search: true
+breadcrumbs: true
+masthead_title: "Sovereign Fronts Docs"
+
+
+words_per_minute: 200
+read_time: false
+
 
 defaults:
   - scope:
@@ -21,7 +37,29 @@ defaults:
       type: docs
     values:
       layout: single
+      author_profile: false
+      share: false
+      related: false
+      show_date: false
       sidebar:
         nav: docs
       toc: true
       toc_sticky: true
+      breadcrumbs: true
+      classes: wide
+
+  - scope:
+      path: ""
+      type: pages
+    values:
+      author_profile: false
+      share: false
+      show_date: false
+
+
+footer:
+  links: []
+
+
+markdown: kramdown
+highlighter: rouge

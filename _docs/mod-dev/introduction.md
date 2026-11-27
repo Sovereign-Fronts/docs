@@ -1,9 +1,12 @@
 ---
-title: Server Flavors
+title: Mod Development
 permalink: /mod-dev/introduction/
 ---
 
-Mods on Cinnamon are primarily written in JavaScript, the language commonly associated with the web. This means that you will need to have at least some basic knowledge on JavaScript or coding itself.
+Mods in Sovereign Fronts are primarily written in Lua 5.4. You can find m
+
+
+JavaScript, the language commonly associated with the web. This means that you will need to have at least some basic knowledge on JavaScript or coding itself.
 
 > [!NOTE]
 > If you do not know any JavaScript you can use this [free source](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide) to learn the basics.
