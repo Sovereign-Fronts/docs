@@ -15,22 +15,22 @@ excerpt: "Everything you need to know about Sovereign Fronts, its gameplay, syst
 feature_row:
   - image_path: /assets/images/gameplay.jpg
     title: "Game Documentation"
-    excerpt: "Learn about gameplay, mechanics, progression, and everything that makes Sovereign Fronts unique."
-    url: /docs/game/
+    excerpt: "Learn about gameplay, mechanics, progression."
+    url: /game/
     btn_label: "Explore Game"
     btn_class: "btn--primary"
 
   - image_path: /assets/images/mechanics.jpg
-    title: "Game Mechanics"
-    excerpt: "Explore combat, crafting, equipment, progression, and other gameplay systems."
-    url: /docs/mechanics/
+    title: "Modding"
+    excerpt: "Explore how to create mods for Sovereign Fronts."
+    url: /modding/
     btn_label: "Explore Mechanics"
     btn_class: "btn--primary"
 
   - image_path: /assets/images/server.jpg
-    title: "Cinnamon Server"
-    excerpt: "Documentation for server administration, commands, configuration, and management."
-    url: /docs/server/
+    title: "Changelog"
+    excerpt: "All changes and versions of Sovereign Fronts"
+    url: /changelog/
     btn_label: "Server Documentation"
     btn_class: "btn--primary"
 ---
