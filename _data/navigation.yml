@@ -1,12 +1,28 @@
-main:
-  - title: Home
-    url: /
+modding:
+  - title: Getting Started
+    children:
+      - title: Introduction
+        url: /modding/
+      - title: Setup
+        url: /modding/setup/
 
-  - title: Game
-    url: /game/
+  - title: Mod Development
+    children:
+      - title: Project Structure
+        url: /modding/project-structure/
+      - title: Creating Mods
+        url: /modding/creating-mods/
 
-  - title: Modding
-    url: /modding/
+  - title: API Reference
+    children:
+      - title: Overview
+        url: /modding/api/
+      - title: Events
+        url: /modding/api/events/
+      - title: Hooks
+        url: /modding/api/hooks/
 
-  - title: Changelog
-    url: /changelog/
+  - title: Examples
+    children:
+      - title: Example Mods
+        url: /modding/examples/

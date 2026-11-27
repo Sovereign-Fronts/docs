@@ -63,6 +63,16 @@ defaults:
       author_profile: false
       share: false
       show_date: false
+  - scope:
+      path: ""
+      type: modding
+    values:
+      layout: single
+      sidebar:
+        nav: modding
+      toc: true
+      toc_sticky: true
+      author_profile: false
 
 
 footer:

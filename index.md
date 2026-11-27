@@ -36,10 +36,3 @@ feature_row:
 ---
 
 {% include feature_row %}
-
-## Welcome to Sovereign Fronts
-test
-
-Your central resource for understanding the game and its systems.
-
-Browse the documentation to find guides, technical references, gameplay information, and server documentation.
