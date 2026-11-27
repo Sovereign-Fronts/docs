@@ -1,8 +1,7 @@
 ---
-layout: home
-title: Modding
-hero:
-  name: Modding
-  text: Sovereign Fronts Modding Guide
-  tagline: Documentation and resources.
+title: Getting Started
+nav_order: 1
+description: Start here for Sovereign Fronts documentation.
 ---
+eeeeeeeee
+# eee
