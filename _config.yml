@@ -34,3 +34,9 @@ defaults:
       layout: single
       sidebar:
         nav: modding
+  - scope:
+      path: ""
+      type: changelog
+    values:
+      layout: single
+      author_profile: false
