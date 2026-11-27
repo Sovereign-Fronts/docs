@@ -7,6 +7,8 @@ baseurl: ""
 remote_theme: "mmistakes/minimal-mistakes@4.28.1"
 minimal_mistakes_skin: "dark"
 
+breadcrumbs: true
+
 plugins:
   - jekyll-include-cache
   - jekyll-remote-theme
