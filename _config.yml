@@ -17,9 +17,17 @@ plugins:
 
 
 collections:
-  docs:
+  game:
     output: true
-    permalink: /:collection/:path/
+    permalink: /game/:path/
+
+  modding:
+    output: true
+    permalink: /modding/:path/
+
+  changelog:
+    output: true
+    permalink: /changelog/:path/
 
 
 search: true
