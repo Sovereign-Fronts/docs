@@ -18,10 +18,10 @@ collections:
     output: true
     permalink: /modding/:name/
 
+
 defaults:
   - scope:
       path: ""
-      type: guides
     values:
       layout: default
 
