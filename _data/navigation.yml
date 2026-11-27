@@ -1,17 +1,12 @@
-docs:
-  - title: welcome
-    children:
-      - title: Introduction
-        url: /introduction/
+main:
+  - title: Home
+    url: /
 
-  - title: Server setup
-    children:
-      - title: Server Flavors
-        url: /setup/server-flavors/
-      - title: Server Creation
-        url: /setup/server-creation/  
+  - title: Game
+    url: /game/
 
-  - title: Mod development
-    children:
-      - title: Introduction
-        url: /mod-dev/introduction/
+  - title: Modding
+    url: /modding/
+
+  - title: Changelog
+    url: /changelog/
