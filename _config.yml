@@ -1,20 +1,15 @@
+
 title: "Sovereign Fronts Docs"
-subtitle: "Game & Server Documentation"
-description: "Documentation for the Sovereign Fronts game and Cinnamon server."
+description: "Documentation for Sovereign Fronts and Cinnamon server."
 url: "https://docs.sovereign-fronts.com"
 baseurl: ""
-locale: "en-US"
-timezone: "Europe/Madrid"
-
 
 remote_theme: "mmistakes/minimal-mistakes@4.28.1"
 minimal_mistakes_skin: "dark"
 
-
 plugins:
   - jekyll-include-cache
   - jekyll-remote-theme
-
 
 collections:
   game:
@@ -27,42 +22,9 @@ collections:
 
   changelog:
     output: true
-    permalink: /changelog/:path/
-
-
-search: true
-breadcrumbs: true
-masthead_title: "Sovereign Fronts Docs"
-
-
-words_per_minute: 200
-read_time: false
-
+    permalink: /changelog/:title/
 
 defaults:
-  - scope:
-      path: ""
-      type: docs
-    values:
-      layout: single
-      author_profile: false
-      share: false
-      related: false
-      show_date: false
-      sidebar:
-        nav: docs
-      toc: true
-      toc_sticky: true
-      breadcrumbs: true
-      classes: wide
-
-  - scope:
-      path: ""
-      type: pages
-    values:
-      author_profile: false
-      share: false
-      show_date: false
   - scope:
       path: ""
       type: modding
@@ -70,14 +32,3 @@ defaults:
       layout: single
       sidebar:
         nav: modding
-      toc: true
-      toc_sticky: true
-      author_profile: false
-
-
-footer:
-  links: []
-
-
-markdown: kramdown
-highlighter: rouge

@@ -1,14 +1,27 @@
 ---
 title: Modding Documentation
-layout: splash
+layout: single
 permalink: /modding/
-breadcrumbs: true
+sidebar:
+  nav: modding
 ---
 
 # Mod Development
 
-Everything you need to develop mods for Sovereign Fronts.
+Documentation for creating mods for Sovereign Fronts.
 
-- [Getting Started](/modding/getting-started/)
-- [API Reference](/modding/api/)
-- [Examples](/modding/examples/)
+## Getting Started
+
+Learn how to set up your development environment.
+
+## Mod Development
+
+Learn about project structure and creating mods.
+
+## API Reference
+
+Explore the modding API, events and hooks.
+
+## Examples
+
+Browse example mods.

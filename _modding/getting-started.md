@@ -1,11 +1,9 @@
+
 ---
 title: Getting Started
-permalink: /modding/getting-started/
 ---
 
-# Getting Started
-
-Welcome to Sovereign Fronts!
+Welcome to Sovereign Fronts mod development!
 
 ## Installation
 
