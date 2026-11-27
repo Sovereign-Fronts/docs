@@ -1,0 +1,14 @@
+/* Remove colored hero backgrounds and blur effects */
+.VPHero,
+.VPHero::before,
+.VPHero::after {
+  background: none !important;
+  filter: none !important;
+  backdrop-filter: none !important;
+}
+
+/* Remove decorative background effects */
+.VPHero .container::before,
+.VPHero .container::after {
+  display: none !important;
+}
