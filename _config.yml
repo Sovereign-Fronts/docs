@@ -29,7 +29,7 @@ jekyll_vitepress:
   branding:
     site_title: "Sovereign Fronts"
   edit_link:
-    enabled: true
+    enabled: false
     pattern: "https://github.com/Sovereign-Fronts/docs/edit/main/:path"
     text: "Edit this page on GitHub"
   last_updated:

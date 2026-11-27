@@ -7,3 +7,5 @@
 
 - title: Modding
   url: /modding/
+  collections: 
+    - modding
