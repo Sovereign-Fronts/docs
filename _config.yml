@@ -11,9 +11,12 @@ plugins:
   - jekyll-vitepress-theme
 
 collections:
+  welcome:
+    output: true
+    permalink: "/:name/"
   guidebook:
     output: true
-    permalink: "guidebook/:name/"
+    permalink: "/guidebook/:name/"
   modding:
     output: true
     permalink: /modding/:name/
