@@ -1,9 +1,9 @@
 - title: Home
   url: /
-- title: Guides
+- title: Guidebook
   url: /getting-started/
   collections:
-    - guides
+    - guidebook
 
 - title: Modding
   url: /modding/getting-started/

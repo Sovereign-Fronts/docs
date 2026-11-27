@@ -1,0 +1,10 @@
+current: auto
+
+items:
+  - id: v2.0
+    title: v2.0 (Latest)
+    url: /
+
+  - id: v1.0
+    title: v1.0
+    url: /v1.0/
