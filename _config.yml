@@ -33,8 +33,6 @@ jekyll_vitepress:
     site_title: "Sovereign Fronts"
   edit_link:
     enabled: false
-    pattern: "https://github.com/Sovereign-Fronts/docs/edit/main/:path"
-    text: "Edit this page on GitHub"
   last_updated:
     enabled: true
     text: "Last updated"
@@ -45,6 +43,10 @@ jekyll_vitepress:
     copyright: "© 2026 Sovereign Fronts"
   doc_footer:
     enabled: true
+  copy_page:
+    enabled: false
+  llms:
+    enabled: false
 
 exclude:
   - Gemfile
