@@ -2,6 +2,7 @@
 title: Modding Documentation
 layout: splash
 permalink: /modding/
+breadcrumbs: true
 ---
 
 # Mod Development

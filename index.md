@@ -7,10 +7,10 @@ header:
   overlay_filter: "0.65"
   overlay_image: /assets/images/home-banner.jpg
   actions:
-    - label: "Explore Documentation"
-      url: /docs/game/introduction/
-    - label: "Cinnamon Server"
-      url: /docs/server/
+    - label: "View Game Docs"
+      url: /game/
+    - label: "How to make Mods"
+      url: /modding/
 excerpt: "Everything you need to know about Sovereign Fronts, its gameplay, systems, and Cinnamon server."
 feature_row:
   - image_path: /assets/images/gameplay.jpg
