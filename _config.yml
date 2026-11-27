@@ -16,7 +16,7 @@ collections:
     permalink: "/:name/"
   modding:
     output: true
-    permalink: /:name/
+    permalink: /modding/:name/
 
 defaults:
   - scope:
