@@ -4,3 +4,6 @@
   url: /getting-started/
   collections:
     - guides
+
+- title: Modding
+  url: /modding/
