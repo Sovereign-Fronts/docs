@@ -1,0 +1,3 @@
+.vp-doc .vp-code-block-title-text[data-icon='terraform'] {
+  --vp-code-file-icon: url("../images/file-icons/lua.svg");
+}

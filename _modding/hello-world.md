@@ -22,7 +22,7 @@ It is absolutely necessary to use the folders as named. As a security measure mo
 ## Logging to console
 
 To get started choose a folder for your mod project and create the following `main.lua` file:
-```go
+```lua
 function link(sf)
 end
 
