@@ -1,7 +1,8 @@
 ---
 title: Hello World
-nav_order: 1
+nav_order: 2
 description: Start here for Sovereign Fronts documentation.
+parent: Getting Started
 ---
 
 # Hello World
