@@ -1,6 +1,6 @@
 ---
 title: Hello World
-nav_order: 3
+nav_order: 4
 description: Start here for Sovereign Fronts documentation.
 parent: Getting Started
 ---
@@ -23,6 +23,4 @@ end
 ```
 {: data-title="server/main.lua"}
 
-As you may notice, printing to console here is different from how you'd expect. In lua printing a message is done via the `print()` method! Instead we use [`sf.getLocalLogger()`](https://docs.sovereign-fronts.com/reference/getlocalogger).
-- `sf.getLocalLogger()` returns the logger corresponding to the thread/environment the mod is running on
-- `sf.getGlobalLogger()` returns the logger associated with the main thread, in other words the server
+As you may notice, printing to console here is different from how you'd expect. In lua printing a message is done via the `print()` method! Instead we use [`sf.getLocalLogger()`](https://docs.sovereign-fronts.com/reference/getlocalogger) which returns the logger corresponding to the thread/environment the mod is running on.
