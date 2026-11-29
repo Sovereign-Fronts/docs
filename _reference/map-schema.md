@@ -1,6 +1,6 @@
 ---
 title: Map Schema
-nav_order: 1
+nav_order: 2
 description: All Map Schemas
 has_children: false
 ---
