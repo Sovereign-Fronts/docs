@@ -7,17 +7,13 @@ parent: Getting Started
 
 # Project Structure
 
-In this page you will learn about the correct structure of a mod.
+In this page you will learn about the structure of a mod. It is composed of four main components:
+1. The `server` folder contains the scripts that will run on the server-side
+2. The `client` folder contains the scripts that will run on the client-side
+3. The `assets` folder contains all of the mod's necessary assets
+4. The `meta.yml` file contains the metadata of your mod (dependencies, id, name, etc.)
 
-## The core components
-
-A mod is generally composed of 4 main components:
-1. The `server` folder which contains scripts that will run on the server-side
-2. The `client` folder which contains scripts that will run on the client-side
-3. The `assets` folder which contains all of the mod's necessary assets
-4. The `meta.yml` file with contains the metadata of your mod (dependencies, id, name, etc.)
-
-It is absolutely necessary to use the folders and files as named. Additionally as a security measure mods can only edit, delete, create or load files in dedicated folders like the `assets` folder. Attempting to do so in any other folder will **not** work and throw an error.
+It is absolutely crucial that you use the folders and files as named, otherwise Sovereign Fronts won't recognize them.
 {: .important }
 
 ## Project entry points

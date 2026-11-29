@@ -6,7 +6,7 @@ parent: Getting Started
 ---
 
 # Creating your first Mod
-To create a new mod, as a general thumb the first file you will want to create is the meta file.
+To create a new mod, as a general rule of thumb the first file you will want to create is the meta file.
 
 The `meta.yml` file is the most important file as it allows Sovereign Fronts to identify, register your mod as well as figure out necessary dependencies for a smooth player experience..
 {: .info }
