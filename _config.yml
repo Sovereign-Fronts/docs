@@ -13,13 +13,16 @@ plugins:
 collections:
   welcome:
     output: true
-    permalink: "/:name/"
+    permalink: /:name/
   guidebook:
     output: true
-    permalink: "/guidebook/:name/"
+    permalink: /guidebook/:name/
   modding:
     output: true
     permalink: /modding/:name/
+  reference:
+    output: true
+    permalink: /reference/:name/
 
 
 defaults:

@@ -9,3 +9,8 @@
   url: /modding/getting-started/
   collections: 
     - modding
+
+- title: Reference Book
+  url: /reference/
+  collections: 
+    - reference
